@@ -1,0 +1,9 @@
+dist/
+node_modules/
+coverage/
+.env
+.env.*
+cookies.json
+.DS_Store
+.antigravitycli/
+*.log

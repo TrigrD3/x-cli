@@ -1,0 +1,32 @@
+{
+  "name": "x-cli-local",
+  "version": "0.1.0",
+  "description": "Local CLI for X automation with a cookie-backed auth option.",
+  "type": "module",
+  "bin": {
+    "xcli": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "agent-twitter-client": "^0.0.18",
+    "commander": "^14.0.2",
+    "dotenv": "^17.4.2",
+    "mime-types": "^3.0.1",
+    "playwright": "^1.60.0",
+    "twitter-api-v2": "^1.29.0",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@types/mime-types": "^3.0.1",
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
